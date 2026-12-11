@@ -1,5 +1,5 @@
 {
-  "summary": "DevSecOps Engineer with hands-on experience building automated, secure, and observable infrastructure across on-premise and cloud environments. Skilled in Kubernetes, Docker, Ansible, GCP, and observability stacks (Grafana, Loki, Prometheus). Experienced with Wazuh SIEM, Zero Trust (Authentik), and ISO 27001 readiness. Strong foundation in virtualization (Proxmox, Ceph), Linux administration, and modern platform engineering practices.",
+  "summary": "DevSecOps / Platform Engineer with hands-on experience delivering secure, automated and observable infrastructure across on-premise and cloud environments (Huawei Cloud, AWS, GCP). Skilled in Kubernetes, OpenShift, Docker, GitOps (ArgoCD), CI/CD and Ansible, with strong database administration experience in PostgreSQL and MySQL/MariaDB, including migrations, backup and replication. Experienced in observability (Grafana, Loki, Prometheus), security operations with Wazuh SIEM, Zero Trust access (Authentik), and ISO 27001 readiness. Solid foundation in Linux administration and virtualization (Proxmox, Ceph). GCP Associate Cloud Engineer certified.",
   "experience": [
     {
       "id": 1,
@@ -7,7 +7,7 @@
       "position": "DevSecOps Engineer",
       "location": "Jakarta",
       "date": "February 2026 - Present",
-      "summary": "<ul><li><p>Deploy and maintain Kubernetes clusters and microservices.</p></li><li><p>Set up and maintain monitoring systems using Prometheus, Grafana, ELK/EFK.</p></li><li><p>Build alerting, log management, and tracing pipelines.</p></li><li><p>Work with Huawei Cloud and On premise.</p></li><li><p>Ensure reliable and repeatable CI/CD pipelines.</p></li><li><p>Perform SCA, SAST, DAST, and container image scanning.</p></li><li><p>Optimise system performance and scalability.</p></li></ul>",
+      "summary": "<ul><li><p>Built monitoring, alerting, log management and distributed tracing pipelines; operate infrastructure on Huawei Cloud, GCP and on-premise servers.</p></li><li><p>Run security operations with Wazuh SIEM, SSH hardening across server fleets, and credential hygiene.</p></li><li><p>Delivered production rollouts for multiple banking clients and provided onsite troubleshooting across the development lifecycle.</p></li><li><p>Deploy and operate microservices on Kubernetes, OpenShift (OCP) and bare-metal, with GitOps delivery through ArgoCD and Jenkins CI/CD pipelines.</p></li><li><p>Designing a company-wide DevOps consolidation: a single self-hosted source control and CI/CD platform replacing per-project pipelines, with centralized secrets management and zero-trust, SSO-secured access.</p></li></ul>",
       "url": "https://skyworx.co.id"
     },
     {
@@ -142,7 +142,7 @@
     {
       "id": 6,
       "name": "Core",
-      "description": "Linux, Ubuntu, Debian, Windows Server, Bash, Python",
+      "description": "Linux, Ubuntu, Debian, RHEL, Windows Server, Bash, Python",
       "level": 4,
       "keywords": [],
       "icon": "linux"
