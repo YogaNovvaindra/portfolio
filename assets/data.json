@@ -151,6 +151,19 @@
   "portfolio": [
     {
       "id": 1,
+      "name": "kubeseal-ui",
+      "imageUrl": "sealer",
+      "description": "A web UI for managing Kubernetes SealedSecrets through shared forms, reviewable Git diffs, and cluster-to-Git drift detection.",
+      "status": "Active",
+      "category": "Web",
+      "tech": "Go, Vue 3, Kubernetes, Sealed Secrets, GitOps, Helm, OIDC",
+      "github": "https://github.com/kubeseal-ui",
+      "demo": null,
+      "featured": false,
+      "key_feature": "Create and review sealed secret changes in a browser, deliver them through Git, and detect drift between the cluster and repository."
+    },
+    {
+      "id": 2,
       "name": "Kubernetes Homelab Platform",
       "imageUrl": "kube",
       "description": "A production-like, self-hosted Kubernetes environment for automation, observability, and security experimentation.",
@@ -164,7 +177,7 @@
       "date": "July 2023 - Present"
     },
     {
-      "id": 2,
+      "id": 3,
       "name": "Virtualization & Distributed Storage Platform",
       "imageUrl": "proxmox",
       "description": "A high-availability on-prem virtualization and distributed storage environment powering multiple clusters and lab workloads.",
@@ -178,7 +191,7 @@
       "date": "September 2019 - Present"
     },
     {
-      "id": 3,
+      "id": 4,
       "name": "Personal Blog",
       "imageUrl": "ghost",
       "description": "A personal blog about tech and lifestyle built with Ghost CMS, hosted on a homelab Kubernetes cluster.",
@@ -191,7 +204,7 @@
       "key_feature": "Self-hosted Ghost CMS utilizing Kubernetes ingress, SSL management, and automated backup workflows."
     },
     {
-      "id": 4,
+      "id": 5,
       "name": "AaPanel Hosting",
       "imageUrl": "aapanel",
       "description": "A self-hosted web hosting control panel for managing websites, databases, and server configurations.",
@@ -204,7 +217,7 @@
       "key_feature": "Centralized web hosting management with Docker integration and simplified server configuration."
     },
     {
-      "id": 5,
+      "id": 6,
       "name": "Craft It",
       "imageUrl": "craftit",
       "description": "CraftIt is a mobile application that allows users to search for images of items they have lying around the house and find creative ways to repurpose them.",
@@ -217,7 +230,7 @@
       "key_feature": "AI-powered image recognition (OpenCV) to suggest creative upcycling ideas for household items."
     },
     {
-      "id": 6,
+      "id": 7,
       "name": "Eco Guardian",
       "imageUrl": "ecoguardian",
       "description": "A platform utilizing Internet of Things to provide real-time environmental pollution monitoring through sensors and a web application.",
@@ -230,7 +243,7 @@
       "key_feature": "Real-time environmental data visualization with IoT sensor integration and instant alert systems."
     },
     {
-      "id": 7,
+      "id": 8,
       "name": "Bimbel Linear",
       "imageUrl": "linear",
       "description": "Bimbel Linear facilitates seamless communication between tutors and students, with tutors serving as instructors. The platform offers scheduling capabilities for organizing classes.",
@@ -243,7 +256,7 @@
       "key_feature": "Seamless class scheduling and real-time tutor-student matching system built with modern Next.js."
     },
     {
-      "id": 8,
+      "id": 9,
       "name": "Tolonto Game App",
       "imageUrl": "tolonto",
       "description": "POS application for rental of PlayStation and computer games, used to record transactions and manage stock of available consoles.",
