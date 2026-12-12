@@ -2,6 +2,7 @@
   "name": "portfolio",
   "version": "0.6.27",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build",
@@ -15,45 +16,13 @@
     "@opentelemetry/sdk-node": "^0.222.0",
     "@opentelemetry/semantic-conventions": "^1.41.1",
     "@tailwindcss/typography": "^0.5.19",
-    "axios": "^1.18.0",
-    "core-js": "^3.47.0",
     "highlight.js": "^11.11.1",
     "nuxt": "^4.5.1",
-    "vue": "^3.5.25",
-    "vue-router": "^4.6.3"
+    "vue": "^3.5.25"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.6",
-    "@babel/eslint-parser": "^7.28.5",
-    "@vue/cli-plugin-babel": "^5.0.9",
-    "@vue/cli-plugin-eslint": "^5.0.9",
-    "@vue/cli-plugin-router": "^5.0.9",
-    "@vue/cli-service": "^5.0.9",
     "autoprefixer": "^10.4.22",
-    "eslint": "^8.57.1",
-    "eslint-plugin-vue": "^9.33.0",
     "postcss": "^8.5.15",
-    "tailwindcss": "^3.4.18",
-    "vue-cli-plugin-tailwind": "^3.0.0"
-  },
-  "eslintConfig": {
-    "root": true,
-    "env": {
-      "node": true
-    },
-    "extends": [
-      "plugin:vue/vue3-essential",
-      "eslint:recommended"
-    ],
-    "parserOptions": {
-      "parser": "@babel/eslint-parser"
-    },
-    "rules": {}
-  },
-  "browserslist": [
-    "> 1%",
-    "last 2 versions",
-    "not dead",
-    "not ie 11"
-  ]
+    "tailwindcss": "^3.4.18"
+  }
 }
