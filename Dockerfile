@@ -1,3 +1,5 @@
+# syntax=docker/dockerfile:1
+
 FROM node:lts AS builder
 
 WORKDIR /app
@@ -7,14 +9,12 @@ COPY . .
 
 # Ghost settings for the build environment
 ARG NUXT_PUBLIC_GHOST_URL
-ARG NUXT_GHOST_KEY
 ENV NUXT_PUBLIC_GHOST_URL=${NUXT_PUBLIC_GHOST_URL}
-ENV NUXT_GHOST_KEY=${NUXT_GHOST_KEY}
 ENV GHOST_URL=${NUXT_PUBLIC_GHOST_URL}
-ENV GHOST_KEY=${NUXT_GHOST_KEY}
 
 # Build the Nuxt 3 application
-RUN npm run build
+RUN --mount=type=secret,id=NUXT_GHOST_KEY,required=true \
+    sh -c 'NUXT_GHOST_KEY="$(cat /run/secrets/NUXT_GHOST_KEY)" npm run build'
 
 # Production image
 FROM node:lts-alpine AS production
@@ -29,11 +29,8 @@ COPY --from=builder /app/.output ./
 
 # Set runtime environment variables
 ARG NUXT_PUBLIC_GHOST_URL
-ARG NUXT_GHOST_KEY
 ENV NUXT_PUBLIC_GHOST_URL=${NUXT_PUBLIC_GHOST_URL}
-ENV NUXT_GHOST_KEY=${NUXT_GHOST_KEY}
 ENV GHOST_URL=${NUXT_PUBLIC_GHOST_URL}
-ENV GHOST_KEY=${NUXT_GHOST_KEY}
 ENV PORT=3000
 ENV NODE_ENV=production
 

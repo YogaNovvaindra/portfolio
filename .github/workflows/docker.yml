@@ -46,6 +46,7 @@ jobs:
           push: true
           build-args: |
             NUXT_PUBLIC_GHOST_URL=${{ 'http://ghost.services:2368' }}
+          secrets: |
             NUXT_GHOST_KEY=${{ secrets.VUE_APP_GHOST_KEY }}
           tags: |
             ghcr.io/yoganovvaindra/portfolio:${{ steps.sha.outputs.sha_short }}
